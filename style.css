@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans TC", sans-serif;
+  color: #f8fafc;
+  background: radial-gradient(circle at top, #334155, #0f172a 65%);
+}
+
+.app {
+  width: min(94vw, 480px);
+  margin: 0 auto;
+  padding: 20px 0 28px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 0.04em;
+}
+
+header p {
+  margin: 6px 0 16px;
+  color: #cbd5e1;
+}
+
+.hud {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.hud div {
+  padding: 10px 6px;
+  border: 1px solid rgb(255 255 255 / 14%);
+  border-radius: 14px;
+  background: rgb(15 23 42 / 55%);
+  color: #cbd5e1;
+  font-size: 0.85rem;
+}
+
+.hud strong {
+  display: block;
+  margin-top: 3px;
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.game-wrap {
+  position: relative;
+  overflow: hidden;
+  border: 3px solid rgb(255 255 255 / 18%);
+  border-radius: 20px;
+  box-shadow: 0 24px 60px rgb(0 0 0 / 45%);
+  background: #14532d;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 28px;
+  background: rgb(2 6 23 / 68%);
+  backdrop-filter: blur(2px);
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.overlay h2 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.overlay p {
+  margin: 0;
+  color: #e2e8f0;
+  line-height: 1.6;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 12px 22px;
+  font: inherit;
+  font-weight: 700;
+  color: #111827;
+  background: #facc15;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #fde047;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.controls button {
+  min-height: 52px;
+  font-size: 1.15rem;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#pauseBtn {
+  background: #e2e8f0;
+  font-size: 0.95rem;
+}
+
+.hint {
+  color: #94a3b8;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}

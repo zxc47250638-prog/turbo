@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>極速賽道 Turbo Lane</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>🏎️ 極速賽道</h1>
+      <p>閃避來車，看看你能跑多遠！</p>
+    </header>
+
+    <section class="hud" aria-label="遊戲資訊">
+      <div>分數<strong id="score">0</strong></div>
+      <div>速度<strong id="speed">0 km/h</strong></div>
+      <div>最高分<strong id="best">0</strong></div>
+    </section>
+
+    <div class="game-wrap">
+      <canvas id="game" width="420" height="640" aria-label="賽車遊戲畫面"></canvas>
+
+      <div id="overlay" class="overlay">
+        <h2 id="overlayTitle">準備出發！</h2>
+        <p id="overlayText">用 ← → 或 A / D 移動車子，閃避前方車輛。</p>
+        <button id="startBtn" type="button">開始遊戲</button>
+      </div>
+    </div>
+
+    <div class="controls" aria-label="觸控控制">
+      <button id="leftBtn" type="button" aria-label="向左">◀</button>
+      <button id="pauseBtn" type="button">暫停</button>
+      <button id="rightBtn" type="button" aria-label="向右">▶</button>
+    </div>
+
+    <p class="hint">鍵盤：← → 移動、↑ 加速、↓ 減速、空白鍵暫停／繼續。手機可按下方按鈕，或在畫面上左右拖曳。</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
